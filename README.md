@@ -60,6 +60,7 @@ ollama run qwen2.5-coder:7b
 > 
 > ![端口占用提示](https://i-blog.csdnimg.cn/direct/e779a071bb584ac4b86f4753af09f003.png)
 
+<img width="1922" height="876" alt="x1" src="https://github.com/user-attachments/assets/e9b5e7d0-d34a-4356-bc48-e2411219d048" />
 
 ## 💻 启动前端项目
 
